@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+
+# Claude Code local settings
+.claude/
+==15.0.0
